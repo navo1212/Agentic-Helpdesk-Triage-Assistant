@@ -1,0 +1,105 @@
+{
+  "faqs": [
+    {
+      "id": "faq-001",
+      "title": "Reset email password",
+      "keywords": ["password", "email", "reset", "login"],
+      "answer": "Use the self-service password reset portal, verify your identity, and then sign in again after the reset completes.",
+      "steps": [
+        "Open the password reset portal.",
+        "Verify your account using your registered phone or email.",
+        "Set a new password that meets the policy rules.",
+        "Sign in again and confirm access."
+      ],
+      "source": "IT Support FAQ"
+    },
+    {
+      "id": "faq-002",
+      "title": "Connect to office Wi-Fi",
+      "keywords": ["wifi", "wireless", "network", "connect"],
+      "answer": "Forget the office Wi-Fi network, reconnect using your employee credentials, and restart the laptop if the signal keeps failing.",
+      "steps": [
+        "Open Wi-Fi settings.",
+        "Forget the office network.",
+        "Reconnect with the correct username and password.",
+        "Restart the laptop if the issue continues."
+      ],
+      "source": "IT Support FAQ"
+    },
+    {
+      "id": "faq-003",
+      "title": "Install approved software",
+      "keywords": ["software", "install", "approved", "application"],
+      "answer": "Submit a software request in the service portal. Approved applications are installed by IT after manager approval when required.",
+      "steps": [
+        "Open the service portal.",
+        "Submit the application request.",
+        "Wait for approval if the software is restricted.",
+        "Install the package after IT confirms availability."
+      ],
+      "source": "IT Support FAQ"
+    },
+    {
+      "id": "faq-004",
+      "title": "Access VPN",
+      "keywords": ["vpn", "remote", "access", "network"],
+      "answer": "Install the approved VPN client, sign in with your company account, and ensure multi-factor authentication is active.",
+      "steps": [
+        "Install the VPN client.",
+        "Enter your company username and password.",
+        "Complete multi-factor authentication.",
+        "Reconnect after changing network settings."
+      ],
+      "source": "IT Support FAQ"
+    }
+  ],
+  "policies": [
+    {
+      "id": "policy-001",
+      "title": "Leave policy",
+      "keywords": ["leave", "vacation", "attendance", "time off"],
+      "summary": "Employees must submit leave requests at least two working days in advance unless it is an emergency.",
+      "source": "HR Policy Handbook"
+    },
+    {
+      "id": "policy-002",
+      "title": "Payroll cutoff policy",
+      "keywords": ["payroll", "salary", "payment", "missing"],
+      "summary": "Payroll corrections must be reported before the monthly cutoff date so Finance can review the issue in the next cycle.",
+      "source": "HR Policy Handbook"
+    },
+    {
+      "id": "policy-003",
+      "title": "Password security policy",
+      "keywords": ["password", "security", "authentication", "mfa"],
+      "summary": "Passwords must be at least 12 characters long and multi-factor authentication must remain enabled on remote access accounts.",
+      "source": "Security Policy"
+    }
+  ],
+  "tickets": [
+    {
+      "id": "INC-1042",
+      "title": "Wi-Fi drops after sleep",
+      "status": "open",
+      "owner": "Infrastructure Team",
+      "summary": "Investigating a recurring network adapter issue on Windows laptops after resume from sleep.",
+      "keywords": ["wifi", "network", "sleep", "disconnect"]
+    },
+    {
+      "id": "INC-1107",
+      "title": "Payroll delay for May",
+      "status": "in_review",
+      "owner": "Finance Team",
+      "summary": "Finance is validating an exception that affected a small set of employees.",
+      "keywords": ["payroll", "salary", "delay", "missing"]
+    },
+    {
+      "id": "INC-1188",
+      "title": "VPN login failure after password reset",
+      "status": "resolved",
+      "owner": "IT Support",
+      "summary": "The issue was fixed by re-enabling MFA and clearing cached credentials.",
+      "keywords": ["vpn", "password", "login", "mfa"]
+    }
+  ]
+}
